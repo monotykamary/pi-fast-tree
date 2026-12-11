@@ -1,6 +1,6 @@
 {
   "name": "pi-fast-tree",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "Fast session tree navigator for pi — slim in-memory projection instead of walking full message payloads",
   "type": "module",
   "author": "Tom X Nguyen",
@@ -44,8 +44,8 @@
     "check": "bun run typecheck && bun run test && bun run lint:dead"
   },
   "devDependencies": {
-    "@earendil-works/pi-coding-agent": "1.5.0",
-    "@earendil-works/pi-tui": "1.5.0",
+    "@earendil-works/pi-coding-agent": "1.9.1",
+    "@earendil-works/pi-tui": "1.9.1",
     "@types/node": "25.9.1",
     "@vitest/coverage-v8": "4.1.7",
     "knip": "6.14.1",
